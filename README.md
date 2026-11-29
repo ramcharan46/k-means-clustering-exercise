@@ -1,4 +1,4 @@
-# K-Means Clustering Exercise
+# K-Means Clustering Exercise — PRO-C133
 
 Uses a CSV dataset to plot within-cluster sum of squares across candidate cluster counts, then visualizes three clusters and their centroids.
 
